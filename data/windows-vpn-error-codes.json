@@ -1,0 +1,35 @@
+{
+  "source": "https://vpnmania.tokyo/data/windows-vpn-error-codes/",
+  "measured_at": "2026-11-04",
+  "environment": "Windows 11 / rasdial",
+  "note": "Only reproduced codes are listed. Codes not in this file were not tested.",
+  "entries": [
+    {
+      "code": 807,
+      "protocol": "PPTP",
+      "test_condition": "接続先IPが到達不能",
+      "observed_result": "接続失敗（エラー807）",
+      "check_first": "接続先IPとポートの到達性",
+      "measured_at": "2026-11-04",
+      "environment": "Windows 11 / rasdial"
+    },
+    {
+      "code": 868,
+      "protocol": "PPTP",
+      "test_condition": "ホスト名が存在しない",
+      "observed_result": "接続失敗（エラー868）",
+      "check_first": "ホスト名の綴りとDNS解決",
+      "measured_at": "2026-11-04",
+      "environment": "Windows 11 / rasdial"
+    },
+    {
+      "code": 809,
+      "protocol": "L2TP",
+      "test_condition": "接続先IPが到達不能",
+      "observed_result": "接続失敗（エラー809）",
+      "check_first": "接続先IPとポートの到達性",
+      "measured_at": "2026-11-04",
+      "environment": "Windows 11 / rasdial"
+    }
+  ]
+}

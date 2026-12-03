@@ -1,0 +1,4 @@
+code,protocol,test_condition,observed_result,check_first,measured_at,environment
+807,PPTP,接続先IPが到達不能,接続失敗（エラー807）,接続先IPとポートの到達性,2026-11-04,Windows 11 / rasdial
+868,PPTP,ホスト名が存在しない,接続失敗（エラー868）,ホスト名の綴りとDNS解決,2026-11-04,Windows 11 / rasdial
+809,L2TP,接続先IPが到達不能,接続失敗（エラー809）,接続先IPとポートの到達性,2026-11-04,Windows 11 / rasdial
